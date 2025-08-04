@@ -22,13 +22,13 @@ export const NAME_PROGRAM_ADDRESS =
  * The `.sol` TLD
  */
 export const ROOT_DOMAIN_ADDRESS =
-  "58PwtjSDuFHuUkYjH9BYnnQKHfwo9reZhC2zMJv9JPkx" as Address;
+  "7xyrTVdPAaM9Hvrb41HtfUHC1ndHnkbumiW5rRWtUC5g" as Address;
 
 /**
  * The SNS Registry program address
  */
 export const REGISTRY_PROGRAM_ADDRESS =
-  "jCebN34bUfdeUYJT13J1yG16XWQpt5PDx6Mse9GUqhR" as Address;
+  "3b3v3jYWsYuBwHHPgyMwNvzosbknpVvk13ccte3dNkbf" as Address;
 
 /**
  * The SNS Name Tokenizer program address
@@ -75,7 +75,7 @@ export const TWITTER_ROOT_PARENT_REGISTRY_ADDRESS =
   "4YcexoW3r78zz16J2aqmukBLRwGq6rAvWzJpkYAXqebv" as Address;
 
 export const VAULT_OWNER =
-  "5D2zKog251d6KPCyFyLMt3KroWwXXPWSgTPyhV22K2gR" as Address;
+  "DEsFp1nXYorrxc19RR8dE13iz1ptW7swUEZeKd5mjsem" as Address;
 
 export const USDC_MINT =
   "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v" as Address;
@@ -104,7 +104,7 @@ export const REFERRERS: Address[] = [
   "XEy9o73JBN2pEuN7aspe8mVLaWbL4ozjJs1tNRxx8bL" as Address, //GoDID
   "D5cLoAGjNTHKU1UGv2bYwbnyRoGTMe3sbpLtJW3fRq91" as Address, //SuiNS
   "FePcCmrr7vgjeFXcXtJHqShSXydaTrga2wfHRt9RrYvP" as Address, //Nansen
-  "5D2zKog251d6KPCyFyLMt3KroWwXXPWSgTPyhV22K2gR" as Address, //SNS
+  "DEsFp1nXYorrxc19RR8dE13iz1ptW7swUEZeKd5mjsem" as Address, //SNS
   "452cMqDHe5cf1Z96HxUNaQjiLckhMiZdZ5abe7oQ2iRB" as Address, //Endless Domains
   "8hmebGRQpZG8RpR3SFTfnuY2K4QgNxyAtqdhR9UuFksB" as Address, //Coupon Vault
 ];

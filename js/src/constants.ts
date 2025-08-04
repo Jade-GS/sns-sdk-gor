@@ -16,14 +16,14 @@ export const HASH_PREFIX = "SPL Name Service";
  * The `.sol` TLD
  */
 export const ROOT_DOMAIN_ACCOUNT = new PublicKey(
-  "58PwtjSDuFHuUkYjH9BYnnQKHfwo9reZhC2zMJv9JPkx",
+  "7xyrTVdPAaM9Hvrb41HtfUHC1ndHnkbumiW5rRWtUC5g",
 );
 
 /**
  * The Registry program ID
  */
 export const REGISTER_PROGRAM_ID = new PublicKey(
-  "jCebN34bUfdeUYJT13J1yG16XWQpt5PDx6Mse9GUqhR",
+  "3b3v3jYWsYuBwHHPgyMwNvzosbknpVvk13ccte3dNkbf",
 );
 
 /**
@@ -68,7 +68,7 @@ export const REFERRERS: PublicKey[] = [
   new PublicKey("XEy9o73JBN2pEuN7aspe8mVLaWbL4ozjJs1tNRxx8bL"), // GoDID
   new PublicKey("D5cLoAGjNTHKU1UGv2bYwbnyRoGTMe3sbpLtJW3fRq91"), // SuiNS
   new PublicKey("FePcCmrr7vgjeFXcXtJHqShSXydaTrga2wfHRt9RrYvP"), // Nansen
-  new PublicKey("5D2zKog251d6KPCyFyLMt3KroWwXXPWSgTPyhV22K2gR"), // SNS
+  new PublicKey("DEsFp1nXYorrxc19RR8dE13iz1ptW7swUEZeKd5mjsem"), // SNS
   new PublicKey("452cMqDHe5cf1Z96HxUNaQjiLckhMiZdZ5abe7oQ2iRB"), // Endless Domains
   new PublicKey("8hmebGRQpZG8RpR3SFTfnuY2K4QgNxyAtqdhR9UuFksB"), // Coupon Vault
 ];
@@ -165,11 +165,11 @@ export const PYTH_MAPPING_ACC = new PublicKey(
 );
 
 export const VAULT_OWNER_DEPRECATED = new PublicKey(
-  "GcWEQ9K78FV7LEHteFVciYApERk5YvQuFDQPk1yYJVXi",
+  "DEsFp1nXYorrxc19RR8dE13iz1ptW7swUEZeKd5mjsem",
 );
 
 export const VAULT_OWNER = new PublicKey(
-  "5D2zKog251d6KPCyFyLMt3KroWwXXPWSgTPyhV22K2gR",
+  "DEsFp1nXYorrxc19RR8dE13iz1ptW7swUEZeKd5mjsem",
 );
 
 export const CUSTOM_BG_TLD = new PublicKey(

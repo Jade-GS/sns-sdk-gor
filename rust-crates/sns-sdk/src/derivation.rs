@@ -10,7 +10,7 @@ pub use constants::*;
 mod constants {
     use super::*;
 
-    pub const ROOT_DOMAIN_ACCOUNT: Pubkey = pubkey!("58PwtjSDuFHuUkYjH9BYnnQKHfwo9reZhC2zMJv9JPkx");
+    pub const ROOT_DOMAIN_ACCOUNT: Pubkey = pubkey!("7xyrTVdPAaM9Hvrb41HtfUHC1ndHnkbumiW5rRWtUC5g");
     pub const REVERSE_LOOKUP_CLASS: Pubkey =
         pubkey!("33m47vH6Eav6jr5Ry86XjhRft2jRBLDnDgPSHoquXi2Z");
 

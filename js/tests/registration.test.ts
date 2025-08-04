@@ -18,7 +18,7 @@ const PYTH_MINT = new PublicKey("HZ1JovNiVvGrGNiiYvEozEVgZ58xaU3RKwX8eACQBCt3");
 const connection = new Connection(process.env.RPC_URL!);
 
 const VAULT_OWNER = new PublicKey(
-  "5D2zKog251d6KPCyFyLMt3KroWwXXPWSgTPyhV22K2gR",
+  "DEsFp1nXYorrxc19RR8dE13iz1ptW7swUEZeKd5mjsem",
 );
 
 test("Register with NFT", async () => {

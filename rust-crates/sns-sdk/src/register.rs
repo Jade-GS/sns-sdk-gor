@@ -8,7 +8,7 @@ pub use constants::*;
 mod constants {
     use super::*;
 
-    pub const REGISTER_PROGRAM_ID: Pubkey = pubkey!("jCebN34bUfdeUYJT13J1yG16XWQpt5PDx6Mse9GUqhR");
+    pub const REGISTER_PROGRAM_ID: Pubkey = pubkey!("3b3v3jYWsYuBwHHPgyMwNvzosbknpVvk13ccte3dNkbf");
 
     pub const REFERRERS: [Pubkey; 3] = [
         pubkey!("3ogYncmMM5CmytsGCqKHydmXmKUZ6sGWvizkzqwT7zb1"), // Test wallet
@@ -70,7 +70,7 @@ mod constants {
         ),
     ];
 
-    pub const VAULT_OWNER: Pubkey = pubkey!("GcWEQ9K78FV7LEHteFVciYApERk5YvQuFDQPk1yYJVXi");
+    pub const VAULT_OWNER: Pubkey = pubkey!("DEsFp1nXYorrxc19RR8dE13iz1ptW7swUEZeKd5mjsem");
 }
 
 #[cfg(feature = "devnet")]
